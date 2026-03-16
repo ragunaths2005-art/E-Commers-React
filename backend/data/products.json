@@ -1,0 +1,262 @@
+[
+    {
+        "name": "iPhone 15",
+        "price": 80000,
+        "description": "Latest Apple smartphone with A16 chip",
+        "ratings": 4.7,
+        "images": [
+            {
+                "image": "https://static1.pocketnowimages.com/wordpress/wp-content/uploads/2023/09/pbi-iphone-15-pro.png"
+            }
+        ],
+        "category": "Mobile",
+        "seller": "Apple Store",
+        "stock": 25,
+        "numOfReviews": 120,
+        "createAt": "2026-03-10"
+    },
+    {
+        "name": "Samsung Galaxy S23",
+        "price": 70000,
+        "description": "Samsung flagship smartphone",
+        "ratings": 4.6,
+        "images": [
+            {
+                "image": "http://smartkoshk.com/cdn/shop/files/303840_rlonbq.webp?v=1705794223"
+            }
+        ],
+        "category": "Mobile",
+        "seller": "Samsung Store",
+        "stock": 30,
+        "numOfReviews": 95,
+        "createAt": "2026-03-10"
+    },
+    {
+        "name": "Dell Inspiron Laptop",
+        "price": 55000,
+        "description": "Dell laptop for students and developers",
+        "ratings": 4.4,
+        "images": [
+            {
+                "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/g-series/g15-5530/media-gallery/gray/non-touch/4-zone-rgb-kb/notebook-laptop-g15-5530-gray-gallery-4.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1160&qlt=100,1&resMode=sharp2&size=1160,804&chrss=full"
+            }
+        ],
+        "category": "Laptop",
+        "seller": "Dell Store",
+        "stock": 15,
+        "numOfReviews": 60,
+        "createAt": "2026-03-10"
+    },
+    {
+        "name": "Sony Headphones",
+        "price": 12000,
+        "description": "Noise cancelling wireless headphones",
+        "ratings": 4.5,
+        "images": [
+            {
+                "image": "https://www.freepnglogos.com/uploads/airpods-png/airpods-pro-airpods-what-the-difference-and-10.png"
+            }
+        ],
+        "category": "Accessories",
+        "seller": "Sony Store",
+        "stock": 40,
+        "numOfReviews": 70,
+        "createAt": "2026-03-10"
+    },
+    {
+        "name": "Apple Watch Series 9",
+        "price": 45000,
+        "description": "Apple smartwatch with health tracking",
+        "ratings": 4.8,
+        "images": [
+            {
+                "image": "https://www.pngall.com/wp-content/uploads/15/Apple-Watch-PNG-File.png"
+            }
+        ],
+        "category": "Watch",
+        "seller": "Apple Store",
+        "stock": 20,
+        "numOfReviews": 110,
+        "createAt": "2026-03-10"
+    },
+    {
+        "name": "HP Pavilion Laptop",
+        "price": 60000,
+        "description": "HP laptop for gaming and coding",
+        "ratings": 4.3,
+        "images": [
+            {
+                "image": "https://www.pikpng.com/pngl/b/468-4687303_hp-pavilion-gaming-laptop-hp-pavilion-gaming-laptop.png"
+            }
+        ],
+        "category": "Laptop",
+        "seller": "HP Store",
+        "stock": 18,
+        "numOfReviews": 50,
+        "createAt": "2026-03-10"
+    },
+    {
+        "name": "Logitech Mouse",
+        "price": 1200,
+        "description": "Wireless mouse for office work",
+        "ratings": 4.2,
+        "images": [
+            {
+                "image": "https://resource.logitechg.com/w_692,c_limit,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/gaming/en/products/g502x-corded/gallery/g502x-corded-gallery-1-white.png?v=1"
+            }
+        ],
+        "category": "Accessories",
+        "seller": "Logitech",
+        "stock": 100,
+        "numOfReviews": 200,
+        "createAt": "2026-03-10"
+    },
+
+
+
+
+    {
+        "name": "iPhone 16",
+        "price": 85000,
+        "description": "Latest Apple smartphone with A16 chip",
+        "ratings": 4.7,
+        "images": [
+            {
+                "image": "https://img-prd-pim.poorvika.com/product/Apple-iphone-16-ultramarine-512gb-Front-Back-View.png"
+            }
+        ],
+        "category": "Mobile",
+        "seller": "Apple Store",
+        "stock": 23,
+        "numOfReviews": 120,
+        "createAt": "2026-03-10"
+    },
+    {
+        "name": "Samsung Galaxy S23",
+        "price": 72000,
+        "description": "Samsung flagship Android phone",
+        "ratings": 4.6,
+        "images": [
+            {
+                "image": "https://pngteam.com/images/samsung-s22-png-800x800_18eb6085.png"
+            }
+        ],
+        "category": "Mobile",
+        "seller": "Samsung Store",
+        "stock": 30,
+        "numOfReviews": 95,
+        "createAt": "2026-03-10"
+    },
+    {
+        "name": "OnePlus 11",
+        "price": 62000,
+        "description": "High performance Android smartphone",
+        "ratings": 4.5,
+        "images": [
+            {
+                "image": "https://static1.xdaimages.com/wordpress/wp-content/uploads/2024/02/oneplus11.png"
+            }
+        ],
+        "category": "Mobile",
+        "seller": "OnePlus",
+        "stock": 18,
+        "numOfReviews": 85,
+        "createAt": "2026-03-10"
+    },
+    {
+        "name": "Dell Inspiron Laptop",
+        "price": 55000,
+        "description": "Laptop for coding and office work",
+        "ratings": 4.4,
+        "images": [
+            {
+                "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/inspiron-notebooks/14-2-in-1-7440-amd/media-gallery/non-fpr/notebook-inspiron-14-7445-midnight-blue-gallery-4.psd?fmt=png-alpha&pscan=auto&scl=1&hei=804&wid=1263&qlt=100,1&resMode=sharp2&size=1263,804&chrss=full"
+            }
+        ],
+        "category": "Laptop",
+        "seller": "Dell",
+        "stock": 16,
+        "numOfReviews": 70,
+        "createAt": "2026-03-10"
+    },
+    {
+        "name": "Sony WH-1000XM5 Headphones",
+        "price": 32000,
+        "description": "Premium noise cancelling headphones",
+        "ratings": 4.8,
+        "images": [
+            {
+                "image": "https://d1ncau8tqf99kp.cloudfront.net/converted/103364_original_local_1200x1050_v3_converted.webp"
+            }
+        ],
+        "category": "Headphone",
+        "seller": "Sony",
+        "stock": 22,
+        "numOfReviews": 110,
+        "createAt": "2026-03-10"
+    },
+    {
+        "name": "Boat Rockerz 550",
+        "price": 2200,
+        "description": "Bluetooth wireless headphones",
+        "ratings": 4.2,
+        "images": [
+            {
+                "image": "http://cdn.shopify.com/s/files/1/0057/8938/4802/products/0cfa4417-0213-4b49-b78e-0ae68aeb7057_1200x1200.png?v=1625046144"
+            }
+        ],
+        "category": "Headphone",
+        "seller": "Boat",
+        "stock": 40,
+        "numOfReviews": 75,
+        "createAt": "2026-03-10"
+    },
+    {
+        "name": "Samsung 55 Inch Smart TV",
+        "price": 65000,
+        "description": "4K Ultra HD Smart TV",
+        "ratings": 4.6,
+        "images": [
+            {
+                "image": "https://www.vhv.rs/dpng/d/109-1095856_transparent-smart-tv-png-panasonic-fx500-png-download.png"
+            }
+        ],
+        "category": "TV",
+        "seller": "Samsung",
+        "stock": 12,
+        "numOfReviews": 140,
+        "createAt": "2026-03-10"
+    },
+    {
+        "name": "Lakme Matte Lipstick",
+        "price": 450,
+        "description": "Long lasting matte lipstick",
+        "ratings": 4.3,
+        "images": [
+            {
+                "image": "http://www.lakmeindia.com/cdn/shop/products/24704H8901030776533.png?v=1653496333"
+            }
+        ],
+        "category": "Makeup",
+        "seller": "Lakme",
+        "stock": 60,
+        "numOfReviews": 80,
+        "createAt": "2026-03-10"
+    },
+    {
+        "name": "Maybelline Superstay Lipstick",
+        "price": 550,
+        "description": "Smooth creamy lipstick",
+        "ratings": 4.5,
+        "images": [
+            {
+                "image": "https://www.maybelline.com/lip-makeup/lipstick/-/media/project/loreal/brand-sites/mny/americas/us/navigation/lip-makeup/featured/polaroid_mny_makl_ssteddytint_developed_1300x1520.jpg?rev=5bc62504778f467182219f1e736cfd90"
+            }
+        ],
+        "category": "Makeup",
+        "seller": "Maybelline",
+        "stock": 50,
+        "numOfReviews": 90,
+        "createAt": "2026-03-10"
+    }
+]
